@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img alt="tests" src="https://img.shields.io/badge/tests-%20passing-2E7D32">
+  <img alt="tests" src="https://img.shields.io/badge/tests-25%20passing-2E7D32">
   <img alt="silent errors" src="https://img.shields.io/badge/silent%20errors-0-2E7D32">
   <img alt="api key" src="https://img.shields.io/badge/API%20key-not%20needed-2E7D32">
   <img alt="license" src="https://img.shields.io/badge/license-MIT-blue">
@@ -124,7 +124,7 @@ Every folder has its own README.
 
 # 8. Testing and CI
 
-`cd backend && pytest` runs  tests offline (LLM calls are mocked). GitHub Actions runs the backend tests and evaluation gate, posts the report to the job summary, and type-checks and builds the frontend.
+`cd backend && pytest` runs 25 tests offline (LLM calls are mocked). GitHub Actions runs the backend tests and evaluation gate, posts the report to the job summary, and type-checks and builds the frontend.
 
 # 9. Roadmap
 
