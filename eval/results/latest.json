@@ -1,0 +1,277 @@
+{
+  "documents": 6,
+  "fields": 60,
+  "field_accuracy": 1.0,
+  "silent_errors": 0,
+  "silent_error_rate": 0.0,
+  "review_rate": 0.0333,
+  "auto_approved_docs": 4,
+  "injected_tried": 24,
+  "injected_caught": 1.0,
+  "per_doc": [
+    {
+      "doc_id": "aurelix",
+      "status": "approved",
+      "needs_review": [],
+      "wrong": [],
+      "silent_errors": []
+    },
+    {
+      "doc_id": "brontavil",
+      "status": "approved",
+      "needs_review": [],
+      "wrong": [],
+      "silent_errors": []
+    },
+    {
+      "doc_id": "corvaline",
+      "status": "approved",
+      "needs_review": [],
+      "wrong": [],
+      "silent_errors": []
+    },
+    {
+      "doc_id": "dermaquell",
+      "status": "needs_review",
+      "needs_review": [
+        "max_daily_dose"
+      ],
+      "wrong": [],
+      "silent_errors": []
+    },
+    {
+      "doc_id": "elvantra",
+      "status": "approved",
+      "needs_review": [],
+      "wrong": [],
+      "silent_errors": []
+    },
+    {
+      "doc_id": "fenomir",
+      "status": "needs_review",
+      "needs_review": [
+        "storage_celsius"
+      ],
+      "wrong": [],
+      "silent_errors": []
+    }
+  ],
+  "injections": [
+    {
+      "doc_id": "aurelix",
+      "field": "strength",
+      "kind": "invented evidence",
+      "caught": true,
+      "issues": [
+        "evidence not found in document"
+      ]
+    },
+    {
+      "doc_id": "aurelix",
+      "field": "strength",
+      "kind": "unknown unit",
+      "caught": true,
+      "issues": [
+        "unknown unit 'tablespoons'"
+      ]
+    },
+    {
+      "doc_id": "aurelix",
+      "field": "storage_celsius",
+      "kind": "min above max",
+      "caught": true,
+      "issues": [
+        "storage minimum is above maximum"
+      ]
+    },
+    {
+      "doc_id": "aurelix",
+      "field": "product_name",
+      "kind": "empty name",
+      "caught": true,
+      "issues": [
+        "schema: String should have at least 1 character"
+      ]
+    },
+    {
+      "doc_id": "brontavil",
+      "field": "strength",
+      "kind": "invented evidence",
+      "caught": true,
+      "issues": [
+        "evidence not found in document"
+      ]
+    },
+    {
+      "doc_id": "brontavil",
+      "field": "strength",
+      "kind": "unknown unit",
+      "caught": true,
+      "issues": [
+        "unknown unit 'tablespoons'"
+      ]
+    },
+    {
+      "doc_id": "brontavil",
+      "field": "storage_celsius",
+      "kind": "min above max",
+      "caught": true,
+      "issues": [
+        "storage minimum is above maximum"
+      ]
+    },
+    {
+      "doc_id": "brontavil",
+      "field": "product_name",
+      "kind": "empty name",
+      "caught": true,
+      "issues": [
+        "schema: String should have at least 1 character"
+      ]
+    },
+    {
+      "doc_id": "corvaline",
+      "field": "strength",
+      "kind": "invented evidence",
+      "caught": true,
+      "issues": [
+        "evidence not found in document"
+      ]
+    },
+    {
+      "doc_id": "corvaline",
+      "field": "strength",
+      "kind": "unknown unit",
+      "caught": true,
+      "issues": [
+        "unknown unit 'tablespoons'"
+      ]
+    },
+    {
+      "doc_id": "corvaline",
+      "field": "storage_celsius",
+      "kind": "min above max",
+      "caught": true,
+      "issues": [
+        "storage minimum is above maximum"
+      ]
+    },
+    {
+      "doc_id": "corvaline",
+      "field": "product_name",
+      "kind": "empty name",
+      "caught": true,
+      "issues": [
+        "schema: String should have at least 1 character"
+      ]
+    },
+    {
+      "doc_id": "dermaquell",
+      "field": "strength",
+      "kind": "invented evidence",
+      "caught": true,
+      "issues": [
+        "evidence not found in document"
+      ]
+    },
+    {
+      "doc_id": "dermaquell",
+      "field": "strength",
+      "kind": "unknown unit",
+      "caught": true,
+      "issues": [
+        "unknown unit 'tablespoons'"
+      ]
+    },
+    {
+      "doc_id": "dermaquell",
+      "field": "storage_celsius",
+      "kind": "min above max",
+      "caught": true,
+      "issues": [
+        "storage minimum is above maximum"
+      ]
+    },
+    {
+      "doc_id": "dermaquell",
+      "field": "product_name",
+      "kind": "empty name",
+      "caught": true,
+      "issues": [
+        "schema: String should have at least 1 character"
+      ]
+    },
+    {
+      "doc_id": "elvantra",
+      "field": "strength",
+      "kind": "invented evidence",
+      "caught": true,
+      "issues": [
+        "evidence not found in document"
+      ]
+    },
+    {
+      "doc_id": "elvantra",
+      "field": "strength",
+      "kind": "unknown unit",
+      "caught": true,
+      "issues": [
+        "unknown unit 'tablespoons'"
+      ]
+    },
+    {
+      "doc_id": "elvantra",
+      "field": "storage_celsius",
+      "kind": "min above max",
+      "caught": true,
+      "issues": [
+        "storage minimum is above maximum"
+      ]
+    },
+    {
+      "doc_id": "elvantra",
+      "field": "product_name",
+      "kind": "empty name",
+      "caught": true,
+      "issues": [
+        "schema: String should have at least 1 character"
+      ]
+    },
+    {
+      "doc_id": "fenomir",
+      "field": "strength",
+      "kind": "invented evidence",
+      "caught": true,
+      "issues": [
+        "evidence not found in document"
+      ]
+    },
+    {
+      "doc_id": "fenomir",
+      "field": "strength",
+      "kind": "unknown unit",
+      "caught": true,
+      "issues": [
+        "unknown unit 'tablespoons'"
+      ]
+    },
+    {
+      "doc_id": "fenomir",
+      "field": "storage_celsius",
+      "kind": "min above max",
+      "caught": true,
+      "issues": [
+        "storage minimum is above maximum"
+      ]
+    },
+    {
+      "doc_id": "fenomir",
+      "field": "product_name",
+      "kind": "empty name",
+      "caught": true,
+      "issues": [
+        "schema: String should have at least 1 character"
+      ]
+    }
+  ]
+}
