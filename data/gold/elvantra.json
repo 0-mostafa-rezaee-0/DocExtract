@@ -1,0 +1,25 @@
+{
+  "product_name": "Elvantra",
+  "active_ingredient": "quinaprolide",
+  "strength": {
+    "value": 100,
+    "unit": "mg"
+  },
+  "dosage_form": "tablet",
+  "route": "oral",
+  "manufacturer": "Lakeside Demo Laboratories",
+  "indications": [
+    "the prevention of motion sickness"
+  ],
+  "contraindications": [
+    "in patients with glaucoma"
+  ],
+  "max_daily_dose": {
+    "value": 300,
+    "unit": "mg"
+  },
+  "storage_celsius": {
+    "min": 20,
+    "max": 25
+  }
+}

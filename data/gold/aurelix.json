@@ -1,0 +1,27 @@
+{
+  "product_name": "Aurelix",
+  "active_ingredient": "velarofen hydrochloride",
+  "strength": {
+    "value": 250,
+    "unit": "mg"
+  },
+  "dosage_form": "film-coated tablet",
+  "route": "oral",
+  "manufacturer": "Northwind Example Pharma",
+  "indications": [
+    "the relief of mild to moderate tension headache in adults",
+    "the short-term treatment of muscle pain"
+  ],
+  "contraindications": [
+    "in patients with known hypersensitivity to velarofen",
+    "in patients with severe kidney impairment"
+  ],
+  "max_daily_dose": {
+    "value": 1000,
+    "unit": "mg"
+  },
+  "storage_celsius": {
+    "min": 20,
+    "max": 25
+  }
+}

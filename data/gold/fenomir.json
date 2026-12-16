@@ -1,0 +1,25 @@
+{
+  "product_name": "Fenomir",
+  "active_ingredient": "dalfexin",
+  "strength": {
+    "value": 500,
+    "unit": "mg"
+  },
+  "dosage_form": "capsule",
+  "route": "oral",
+  "manufacturer": "Harbor Sample Therapeutics",
+  "indications": [
+    "the treatment of uncomplicated skin infections caused by susceptible bacteria"
+  ],
+  "contraindications": [
+    "in patients allergic to dalfexin or related antibiotics"
+  ],
+  "max_daily_dose": {
+    "value": 2,
+    "unit": "g"
+  },
+  "storage_celsius": {
+    "min": 15,
+    "max": 30
+  }
+}

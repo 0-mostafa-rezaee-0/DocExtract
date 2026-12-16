@@ -1,0 +1,22 @@
+PRESCRIBING INFORMATION (FICTIONAL SAMPLE LABEL)
+
+Product name: Corvaline
+Active ingredient: tetrazolam citrate
+Strength: 40 mg
+Dosage form: extended-release capsule
+Route: oral
+Manufacturer: Northwind Example Pharma
+
+1 INDICATIONS AND USAGE
+Corvaline is indicated for the management of high blood pressure in adults.
+
+2 DOSAGE AND ADMINISTRATION
+Swallow one capsule whole once daily. Do not exceed 80 mg in 24 hours.
+
+3 CONTRAINDICATIONS
+Do not use during pregnancy.
+Do not use in patients with a history of angioedema.
+Do not use with other tetrazolam products.
+
+4 HOW SUPPLIED / STORAGE
+Store between 15 C and 30 C.

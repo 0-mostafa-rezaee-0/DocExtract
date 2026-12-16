@@ -1,0 +1,25 @@
+{
+  "product_name": "Brontavil",
+  "active_ingredient": "semadrine sulfate",
+  "strength": {
+    "value": 5,
+    "unit": "mg/mL"
+  },
+  "dosage_form": "oral solution",
+  "route": "oral",
+  "manufacturer": "Lakeside Demo Laboratories",
+  "indications": [
+    "the treatment of seasonal allergy symptoms in adults and children 6 years and older"
+  ],
+  "contraindications": [
+    "in patients taking other semadrine products"
+  ],
+  "max_daily_dose": {
+    "value": 20,
+    "unit": "mg"
+  },
+  "storage_celsius": {
+    "min": 2,
+    "max": 8
+  }
+}

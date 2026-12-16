@@ -1,0 +1,22 @@
+{
+  "product_name": "Dermaquell",
+  "active_ingredient": "lumicort acetate",
+  "strength": {
+    "value": 0.1,
+    "unit": "%"
+  },
+  "dosage_form": "cream",
+  "route": "topical",
+  "manufacturer": "Harbor Sample Therapeutics",
+  "indications": [
+    "the relief of itching and redness caused by mild skin irritation"
+  ],
+  "contraindications": [
+    "on broken skin"
+  ],
+  "max_daily_dose": null,
+  "storage_celsius": {
+    "min": null,
+    "max": 25
+  }
+}

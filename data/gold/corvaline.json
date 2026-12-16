@@ -1,0 +1,27 @@
+{
+  "product_name": "Corvaline",
+  "active_ingredient": "tetrazolam citrate",
+  "strength": {
+    "value": 40,
+    "unit": "mg"
+  },
+  "dosage_form": "extended-release capsule",
+  "route": "oral",
+  "manufacturer": "Northwind Example Pharma",
+  "indications": [
+    "the management of high blood pressure in adults"
+  ],
+  "contraindications": [
+    "during pregnancy",
+    "in patients with a history of angioedema",
+    "with other tetrazolam products"
+  ],
+  "max_daily_dose": {
+    "value": 80,
+    "unit": "mg"
+  },
+  "storage_celsius": {
+    "min": 15,
+    "max": 30
+  }
+}
