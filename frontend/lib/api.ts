@@ -35,3 +35,5 @@ export const review = (
   id: string,
   body: { reviewer: string; corrections: Record<string, unknown>; confirm: string[]; approve: boolean; note: string },
 ) => request<DocRecord>(`/documents/${id}/review`, { method: "POST", body: JSON.stringify(body) });
+export const addDocument = (name: string, text: string) =>
+  request<DocRecord>("/documents", { method: "POST", body: JSON.stringify({ name, text }) });

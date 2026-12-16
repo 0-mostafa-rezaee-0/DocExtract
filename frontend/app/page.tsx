@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { DocRecord, DocSummary, extract, getText, listDocuments, review } from "@/lib/api";
+import { DocRecord, DocSummary, addDocument, extract, getText, listDocuments, review } from "@/lib/api";
 
 const show = (v: unknown) => (v === null || v === undefined ? "—" : JSON.stringify(v));
 
@@ -16,6 +16,8 @@ export default function Home() {
   const [note, setNote] = useState("");
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
+  const [pasteName, setPasteName] = useState("");
+  const [pasteText, setPasteText] = useState("");
 
   const refresh = () => listDocuments().then(setDocs).catch((e) => setError(String(e.message ?? e)));
   useEffect(() => {
@@ -31,6 +33,24 @@ export default function Home() {
     try {
       setText((await getText(id)).text);
       setRecord(await extract(id));
+      refresh();
+    } catch (e) {
+      setError(e instanceof Error ? e.message : String(e));
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  async function paste() {
+    setError("");
+    setBusy(true);
+    try {
+      const rec = await addDocument(pasteName.trim(), pasteText);
+      setActive(rec.doc_id);
+      setText(pasteText);
+      setRecord(rec);
+      setEdits({});
+      setConfirm([]);
       refresh();
     } catch (e) {
       setError(e instanceof Error ? e.message : String(e));
@@ -69,6 +89,22 @@ export default function Home() {
         Pick a fictional sample label. Fields with low confidence or a failed check are highlighted. Confirm or
         correct each one, then approve. Every correction is kept with who made it and when.
       </p>
+      <details className="small">
+        <summary>Paste your own label (kept in memory only)</summary>
+        <div className="review">
+          <input value={pasteName} onChange={(e) => setPasteName(e.target.value)} placeholder="Name (letters, digits, - or _)" />
+          <button className="revise" onClick={paste} disabled={busy || !pasteName.trim() || pasteText.length < 20}>
+            Extract
+          </button>
+        </div>
+        <textarea
+          value={pasteText}
+          onChange={(e) => setPasteText(e.target.value)}
+          rows={8}
+          style={{ width: "100%", marginTop: 8, fontFamily: "monospace" }}
+          placeholder={"Product name: ...\nStrength: 10 mg\n...\n1 INDICATIONS AND USAGE\n..."}
+        />
+      </details>
       {error && <p className="error">{error}</p>}
       <div className="layout">
         <div className="doclist">

@@ -45,7 +45,7 @@ The sample documents are six **fictional** drug labels (made-up products and com
 1. **Extract** ten fields from a label: product, ingredient, strength, dosage form, route, manufacturer, indications, contraindications, maximum daily dose and storage temperature.
 2. **Validate** every field and lower its confidence when a check fails, writing the reason.
 3. **Route**: fields below the threshold, or with any issue, go to review; clean documents are approved automatically.
-4. **Review** in the web page: confirm or correct each flagged field, then approve.
+4. **Review** in the web page: confirm or correct each flagged field, then approve. You can also paste your own label text.
 5. **Export** approved records only, as plain JSON.
 
 See [docs/architecture.md](docs/architecture.md) for the flow and design decisions.
@@ -82,6 +82,7 @@ All three go through the same validator, so an LLM's invented value is caught th
 | --- | --- |
 | `GET /health` | Status, number of documents, provider |
 | `GET /documents` | Every document with its review status and open fields |
+| `POST /documents` | Paste your own label text (`{name, text}`); kept in memory only, extracted at once |
 | `GET /documents/{id}/text` | The source text |
 | `POST /documents/{id}/extract` | Extract, validate and route; returns the record |
 | `GET /documents/{id}/record` | The current record |
