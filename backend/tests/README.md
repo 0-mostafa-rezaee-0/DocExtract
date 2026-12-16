@@ -12,6 +12,7 @@ Tests for every part of the pipeline. They run offline: LLM calls are replaced w
 | `test_validator.py` | Each validation check, including invented evidence |
 | `test_review.py` | Auto-approval, blocked approval, audited corrections, restart from disk |
 | `test_api.py` | Extract, review and export over HTTP, and error codes |
+| `test_mcp_server.py` | MCP tools listed, extract/review round trip, call through the protocol layer |
 | `test_eval_gate.py` | The evaluation gates must pass |
 | `conftest.py` | Import paths |
 

@@ -14,6 +14,7 @@ The core logic: turn a document into typed JSON, check every field, and decide w
 | `pipeline.py` | Runs extract + validate, flags fields for review, and stores records with an audit trail of corrections |
 | `scoring.py` | Field-level comparison with gold answers |
 | `api.py` | HTTP endpoints |
+| `mcp_server.py` | The same pipeline as MCP tools for other agents: `list_documents`, `extract_document`, `review_document` |
 | `config.py` | Settings from environment variables |
 
 # 3. Usage

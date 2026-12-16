@@ -2,11 +2,11 @@
 
 <p align="center">
   <b>Document-to-JSON extraction you can trust: every field carries its evidence, checks decide the confidence, and anything doubtful goes to a person before it is approved.</b><br>
-  FastAPI · Next.js · Pydantic schema · rule-based and LLM extractors (Ollama, any OpenAI-compatible API) · validation · human review with audit trail · evaluation gate in CI
+  FastAPI · Next.js · MCP server · Pydantic schema · rule-based and LLM extractors (Ollama, any OpenAI-compatible API) · validation · human review with audit trail · evaluation gate in CI
 </p>
 
 <p align="center">
-  <img alt="tests" src="https://img.shields.io/badge/tests-25%20passing-2E7D32">
+  <img alt="tests" src="https://img.shields.io/badge/tests-29%20passing-2E7D32">
   <img alt="silent errors" src="https://img.shields.io/badge/silent%20errors-0-2E7D32">
   <img alt="api key" src="https://img.shields.io/badge/API%20key-not%20needed-2E7D32">
   <img alt="license" src="https://img.shields.io/badge/license-MIT-blue">
@@ -20,6 +20,7 @@
 - [3. Quick start](#3-quick-start)
 - [4. Choosing an extractor](#4-choosing-an-extractor)
 - [5. API](#5-api)
+- [5.1. Use it from another agent (MCP)](#51-use-it-from-another-agent-mcp)
 - [6. Evaluation](#6-evaluation)
 - [7. Repository structure](#7-repository-structure)
 - [8. Testing and CI](#8-testing-and-ci)
@@ -89,6 +90,20 @@ All three go through the same validator, so an LLM's invented value is caught th
 | `POST /documents/{id}/review` | `{reviewer, corrections, confirm, approve, note}`; 409 if approval is still blocked |
 | `GET /export` | Approved records only |
 
+## 5.1. Use it from another agent (MCP)
+
+`python -m docextract.mcp_server` (from `backend/`) exposes the same pipeline as MCP tools over stdio: `list_documents`, `extract_document` (a sample or your own text) and `review_document`. The review rule still holds for agents: approval is refused while a flagged field is open, so the calling agent has to show those fields to its user first.
+
+Example Claude Desktop entry:
+
+```json
+{
+  "mcpServers": {
+    "docextract": { "command": "python", "args": ["-m", "docextract.mcp_server"], "cwd": "/path/to/DocExtract/backend" }
+  }
+}
+```
+
 # 6. Evaluation
 
 `python eval/run_eval.py` compares every field with hand-written gold answers, then plants 24 wrong values (invented evidence, unknown unit, impossible range, empty name) to check that validation catches them.
@@ -124,7 +139,7 @@ Every folder has its own README.
 
 # 8. Testing and CI
 
-`cd backend && pytest` runs 25 tests offline (LLM calls are mocked). GitHub Actions runs the backend tests and evaluation gate, posts the report to the job summary, and type-checks and builds the frontend.
+`cd backend && pytest` runs 29 tests offline (LLM calls are mocked). GitHub Actions runs the backend tests and evaluation gate, posts the report to the job summary, and type-checks and builds the frontend.
 
 # 9. Roadmap
 
