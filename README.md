@@ -5,6 +5,8 @@
   FastAPI · Next.js · MCP server · Pydantic schema · rule-based and LLM extractors (Ollama, any OpenAI-compatible API) · validation · human review with audit trail · evaluation gate in CI
 </p>
 
+<p align="center"><b>Live demo:</b> <a href="https://docextract-eosin.vercel.app">docextract-eosin.vercel.app</a></p>
+
 <p align="center">
   <img alt="tests" src="https://img.shields.io/badge/tests-29%20passing-2E7D32">
   <img alt="silent errors" src="https://img.shields.io/badge/silent%20errors-0-2E7D32">
